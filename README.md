@@ -2,10 +2,12 @@
 
 [𝕏 @shera54529](https://x.com/shera54529) · [NPCs Lab](https://npcslab.com) · [Compute Atlas](https://compute.guan-view.com)
 
+**English** · [简体中文](https://github.com/SheraSnow/SheraSnow/blob/main/README.zh-CN.md)
+
 **Designer · Community Organizer @ NPCs Lab · 3D Explorer**
 
-欢迎来到我的小小工作室。  
-这里有设计、有趣的人、正在成形的小世界，以及对可爱事物的持续偏爱。
+Welcome to my little studio.  
+A place for design, interesting people, and little worlds taking shape—with a soft spot for cute things.
 
 *Making things, bringing people together, and leaving room for play.*
 
@@ -13,75 +15,67 @@
 
 ## 🎨 Designer, first.
 
-我是一名 Designer，主要做产品与体验设计。
+I’m a Designer, working mainly in product and experience design.
 
-我喜欢梳理复杂的问题，也喜欢打磨细小的感受：
-信息能不能更清楚一点，操作能不能更顺手一点，
-某个细节能不能让人忍不住说一句「这个好可爱」。
+I enjoy untangling complicated problems and paying attention to the little things:
+Could this information be clearer? Could this interaction feel smoother?
+Could one tiny detail make someone smile and say, “That’s so cute”?
 
-从需求、原型到最后的呈现，我关心一个想法怎样变成真实可用的体验。
-也喜欢与 AI 一起尝试新的创作方式，让脑海里的东西慢慢落地。
+From early requirements and prototypes to the finished experience, I care about helping ideas become things people can actually use.
+I also enjoy exploring new ways to create with AI, bringing what’s in my head a little closer to the real world.
 
-**希望做出来的东西好用、耐看，也有一点自己的性格。**
+**I want to make things that feel good to use, are lovely to look at, and have a little personality of their own.**
 
 ## 🪴 A few things I’m growing
 
 ### 🪩 [NPCs Lab](https://npcslab.com)
 
-**有趣的人，在这里组队。**
+**A place for interesting people to party up.**
 
-我在 NPCs Lab 运营社区、组织活动，让喜欢 AI、设计与创造的人有机会相遇。
+At NPCs Lab, I run the community and organize events, bringing together people who enjoy AI, design, and making things.
 
-我们通过「疯狂星期 SI」这样的交流活动，
-分享最近的实践、交换还没完全成形的想法，
-也寻找下一次可以一起动手的事情。
+Through gatherings like “Crazy SI Thursday,” we share what we’ve been trying, swap ideas that are still taking shape, and find things we’d like to make together next.
 
-对我来说，组织活动也是一种设计：
-从第一次看到活动介绍，到到场、交流，再到结束后还想保持联系，
-每一步都值得用心。
+To me, organizing an event is also a kind of design:
+from the first invitation to showing up, starting a conversation, and wanting to stay in touch afterward, every little step deserves care.
 
-希望大家带着好奇心来，带着一点灵感和新的连接回去。
+I hope people arrive with curiosity and leave with a little inspiration and a few new connections.
 
-[来 NPCs Lab 坐坐 ↗](https://npcslab.com)
+[Come hang out at NPCs Lab ↗](https://npcslab.com)
 
 ### 🌐 [Compute Atlas](https://compute.guan-view.com)
 
-**看看支撑 AI 的世界，正在怎样生长。**
+**Explore the growing world behind AI.**
 
-一个探索全球 AI 算力与基础设施的可视化项目。
+A visualization project exploring global AI compute and infrastructure.
 
-从一座数据中心到全球分布，
-通过地图、排名和可追溯的公开资料，
-观察已经建成的算力，以及正在形成的计划。
+From individual data centers to the global landscape, maps, rankings, and traceable public sources help make sense of the capacity already built and the plans taking shape.
 
-在这里，研究、信息设计和交互体验走到了一起。
+A place where research, information design, and interaction come together.
 
-[打开这张算力地图 ↗](https://compute.guan-view.com)
+[Explore the compute atlas ↗](https://compute.guan-view.com)
 
 ## 🧊 A little 3D playground
 
-我很喜欢可爱的东西，也喜欢把脑海里的画面变成可以看见的小世界。
+I love cute things—and turning the pictures in my head into little worlds I can see.
 
-我会和 AI 一起探索 3D 创作：
-小物件、小角色、小场景，
-以及一些「只是觉得做出来会很开心」的东西。
+I explore 3D creation with AI:
+little objects, little characters, little scenes,
+and things made simply because they seem fun to bring into the world.
 
-这里也会慢慢长出一个自己的 3D 玩具架。  
-以后，希望把一些完成的模型整理好、开源出来，
-让它们有机会出现在更多人的作品里。
+This space will slowly grow its own little 3D toy shelf.  
+Eventually, I’d love to tidy up and open-source some finished models, so they can find a home in other people’s creations, too.
 
-**还在探索，也还在快乐地捏东西。**
+**Still exploring. Still happily making little things.**
 
 ## 🌱 Growing, one little thing at a time.
 
-这个空间会慢慢收集我的设计实践、创作实验，
-以及那些值得留下来、也值得分享的小成果。
+This space will gradually collect my design work, creative experiments, and little things worth keeping and sharing.
 
-我喜欢从一个小小的念头开始，
-一边做，一边学，再让它长成自己的样子。
+I like starting with a tiny idea, learning as I go, and giving it room to become something of its own.
 
-如果你也喜欢设计、社区、AI 创作，或者可爱的 3D 小东西——  
-欢迎[来 X 找我玩](https://x.com/shera54529)。
+If you enjoy design, communities, creating with AI, or cute little 3D things—  
+[come say hi on X](https://x.com/shera54529).
 
 ---
 
