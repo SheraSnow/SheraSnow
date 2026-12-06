@@ -1,3 +1,5 @@
+![奶油色迷你 3D 工作室：设计桌、小熊、社区圆桌和陈列小模型的玩具架。](https://raw.githubusercontent.com/SheraSnow/SheraSnow/main/assets/little-studio-cover.png)
+
 # Hi, I’m SheeRrra 🧸
 
 [𝕏 @shera54529](https://x.com/shera54529) · [NPCs Lab](https://npcslab.com) · [Compute Atlas](https://compute.guan-view.com)
