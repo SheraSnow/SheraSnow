@@ -1,5 +1,3 @@
-![A cozy miniature 3D studio with a design desk, a teddy bear, a community table, and a shelf of little models.](https://raw.githubusercontent.com/SheraSnow/SheraSnow/main/assets/little-studio-cover.png)
-
 # Hi, I’m SheeRrra 🧸
 
 [𝕏 @shera54529](https://x.com/shera54529) · [NPCs Lab](https://npcslab.com) · [Compute Atlas](https://compute.guan-view.com)
